@@ -1,0 +1,15 @@
+{
+  "localhost": {
+    "chainId": 31337,
+    "address": "0xA51c1fc2f0D1a1b8494Ed1FE312d7C3a78Ed91C0",
+    "rpcUrl": "http://127.0.0.1:8545",
+    "deployBlock": 0
+  },
+  "sepolia": {
+    "chainId": 11155111,
+    "address": "0x7B3A734e2F9aa158F21E81b96021dcc4c4aa7BF5",
+    "rpcUrl": "https://ethereum-sepolia-rpc.publicnode.com",
+    "deployBlock": 12259316,
+    "explorer": "https://sepolia.etherscan.io"
+  }
+}
