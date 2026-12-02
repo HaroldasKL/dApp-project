@@ -218,9 +218,25 @@ plus about 0.3 Sepolia ETH for the VRF subscription.
 
 ## How we used AI tools
 
-TODO (write this in your own words): which parts were generated with AI (e.g. Claude Code for the contract,
-tests, frontend and this README), what you reviewed or changed yourself, and what you verified (tests,
-the on-chain check of the Chainlink addresses, the Sepolia test spins, the callback gas bug).
+I used Claude Code (Anthropic) as a coding assistant throughout the project.
+
+**My part:** I came up with the idea of an on-chain roulette and was responsible for choosing the
+technology stack (Solidity + Hardhat, Chainlink VRF for the randomness, React + web3.js for the frontend)
+and for the architectural decisions: how a spin flows from the bet to the VRF callback, pull payments
+instead of paying inside the callback, the bank reserve, the refund for stuck spins, and paying the
+VRF fees in Sepolia ETH. I also decided how the app should look and feel, and I did the Sepolia setup
+myself (wallet, VRF subscription, funding, adding the contract as a consumer).
+
+**What AI helped with:**
+- Writing the code: the contract, the tests, the deployment scripts and the frontend components.
+- Getting unstuck when something did not work, for example integrating the contract with the frontend
+  (web3.js calls, reading events, MetaMask network and permission errors), JavaScript issues, and
+  finding why the first winning spin on Sepolia failed (the VRF callback ran out of gas).
+- UI design: the dashboard layout, the wheel animation, sound effects and 3D effects.
+
+**How I checked the result:** the 39 automated tests, playing the full game locally against a mock
+oracle, checking the Chainlink addresses on-chain before deploying, and real test spins on Sepolia
+(both losing and winning) after deployment.
 
 ## Limitations and next steps
 
