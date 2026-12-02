@@ -27,7 +27,7 @@ printed by `npx hardhat node`. After restarting the node, reset MetaMask's accou
 
 ## Run against Sepolia
 
-After deploying (see `../backend/README.md`), `npm run export-abi` in `backend/` writes the Sepolia address
+After deploying (see the [main README](../README.md#deploy-your-own-copy-to-sepolia)), `npm run export-abi` in `backend/` writes the Sepolia address
 into `src/contracts/deployments.json`. Then:
 
 ```bash
