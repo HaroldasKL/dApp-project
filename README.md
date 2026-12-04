@@ -12,7 +12,7 @@ owner of the casino, can predict or change the result.
 | Contract source | [`backend/contracts/Roulette.sol`](backend/contracts/Roulette.sol) |
 | Owner (the house) | [`0xD95c1A9605A9534B3622120c0c84F2DB5D4b2805`](https://sepolia.etherscan.io/address/0xD95c1A9605A9534B3622120c0c84F2DB5D4b2805) |
 | Randomness | Chainlink VRF v2.5, coordinator `0x9DdfaCa8183c41ad55329BdeeD9F6A8d53168B1B`, fees paid in Sepolia ETH |
-| Pitch video | `TODO link` |
+| Demo video | [youtu.be/OD8mxPUzkLY](https://youtu.be/OD8mxPUzkLY) |
 
 ## Repository layout
 
